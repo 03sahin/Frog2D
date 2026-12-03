@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!221 &22100000
+AnimatorOverrideController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: ChameleonAnimator
+  m_Controller: {fileID: 9100000, guid: ede491207e2960647a0e7b5e632f9045, type: 2}
+  m_Clips:
+  - m_OriginalClip: {fileID: 7400000, guid: 2c5cab8d637b467408e8633eb67ff010, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: a4aa839f71dae274bbc9e43d09739039, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 3c13214e127017140afc7cc61c89585f, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 1a15d61727b116344bafd1995365d2fc, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: f9066b6458ef7a44f81e00eb47621f8a, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 5051701cbc979d94aad1b17ecd9d757a, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 495435b0bcaed284493778e0615bb267, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: f9b8159844ad2eb47acc162b1193c60e, type: 2}

@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!221 &22100000
+AnimatorOverrideController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: SpikedHeadAnimator
+  m_Controller: {fileID: 9100000, guid: 01d55cfb527bf7742b02c008fe3b2cae, type: 2}
+  m_Clips:
+  - m_OriginalClip: {fileID: 7400000, guid: 22df2b33ef7471748ad1b479247a8a28, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 908f2c96654265e4b8f92d04bb08777d, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: fd318c427d79f5042928e0014e10ed84, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: eede1cc3459b5a14cb6bba0050b37d6d, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 99141e57664038e418fa6a93fc19be4b, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 2fb348fd98ac12c41accf3bb5e8c7deb, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 13d749f2e30437941b93852a31ac9076, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 0276db8cfc6446540903141fd8b9ec27, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: c9429bae8bf791440b5b4adadd9b372a, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 57a4b2e60af258c4d9f6b1e099d40d3c, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 554c27b93d7684747b50356b216eb6a0, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 4e92c5afaae0ddd40b9781fccc82a8e0, type: 2}
